@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2026-12-07T00:00:05.275293+00:00",
+ "generated_at": "2026-12-07T00:40:05.417321+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -28,22 +28,22 @@
  "summary": {
   "tracking_start": "2026-10-18",
   "tracking_days": 51,
-  "betting_days": 8,
-  "bets_settled": 21,
-  "bets_open_published": 1,
+  "betting_days": 9,
+  "bets_settled": 22,
+  "bets_open_published": 0,
   "wins": 11,
-  "win_rate_pct": 52.38,
-  "staked_usd": 29.67,
-  "pnl_usd": 2.33,
-  "fees_usd": 1.21,
-  "roi_on_stake_pct": 7.84,
-  "return_on_capital_pct": 4.36,
-  "max_drawdown_pct": -7.93,
-  "profit_factor": 1.148,
+  "win_rate_pct": 50.0,
+  "staked_usd": 31.73,
+  "pnl_usd": 0.27,
+  "fees_usd": 1.31,
+  "roi_on_stake_pct": 0.84,
+  "return_on_capital_pct": 0.5,
+  "max_drawdown_pct": -11.33,
+  "profit_factor": 1.015,
   "avg_entry_price": 0.3955,
   "avg_clv_cents": 0.11,
   "pnl_sources": {
-   "kalshi_settlement": 21,
+   "kalshi_settlement": 22,
    "bot_ledger": 0
   }
  },
@@ -143,6 +143,18 @@
    "return_on_capital_pct": -8.99,
    "cum_pnl": 2.33,
    "drawdown_pct": -7.93
+  },
+  {
+   "period": "2026-12-06",
+   "bets": 1,
+   "wins": 0,
+   "staked": 2.06,
+   "pnl": -2.06,
+   "fees": 0.1,
+   "roi_on_stake_pct": -100.0,
+   "return_on_capital_pct": -3.86,
+   "cum_pnl": 0.27,
+   "drawdown_pct": -11.33
   }
  ],
  "weekly": [
@@ -195,6 +207,16 @@
    "fees": 0.57,
    "roi_on_stake_pct": 21.52,
    "return_on_capital_pct": 5.31
+  },
+  {
+   "period": "2026-W49",
+   "bets": 1,
+   "wins": 0,
+   "staked": 2.06,
+   "pnl": -2.06,
+   "fees": 0.1,
+   "roi_on_stake_pct": -100.0,
+   "return_on_capital_pct": -3.86
   }
  ],
  "monthly": [
@@ -217,6 +239,16 @@
    "fees": 1.06,
    "roi_on_stake_pct": -1.34,
    "return_on_capital_pct": -0.64
+  },
+  {
+   "period": "2026-12",
+   "bets": 1,
+   "wins": 0,
+   "staked": 2.06,
+   "pnl": -2.06,
+   "fees": 0.1,
+   "roi_on_stake_pct": -100.0,
+   "return_on_capital_pct": -3.86
   }
  ],
  "nfl_weeks": [
@@ -279,6 +311,16 @@
    "fees": 0.47,
    "roi_on_stake_pct": -18.98,
    "return_on_capital_pct": -3.95
+  },
+  {
+   "period": "2026-wk13",
+   "bets": 1,
+   "wins": 0,
+   "staked": 2.06,
+   "pnl": -2.06,
+   "fees": 0.1,
+   "roi_on_stake_pct": -100.0,
+   "return_on_capital_pct": -3.86
   }
  ],
  "bets": [
@@ -842,17 +884,17 @@
    "selection": "CAR wins",
    "contracts": 7.0,
    "entry_price": 0.28,
-   "fees": 0.0987,
-   "cost": 2.0587,
+   "fees": 0.0988,
+   "cost": 2.0588,
    "model_prob": 0.375,
    "edge_pp_at_entry": 8.09,
    "closing_price": 0.28,
    "clv_cents": 0.0,
-   "status": "open",
-   "result": null,
-   "pnl": null,
-   "settled_at": null,
-   "pnl_source": null
+   "status": "settled",
+   "result": "lost",
+   "pnl": -2.0588,
+   "settled_at": "2026-12-07T00:35:29.289074Z",
+   "pnl_source": "kalshi_settlement"
   }
  ],
  "verification": {
