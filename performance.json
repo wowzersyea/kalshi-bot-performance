@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2026-12-09T00:00:04.482957+00:00",
+ "generated_at": "2026-12-10T00:00:04.330295+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -27,7 +27,7 @@
  },
  "summary": {
   "tracking_start": "2026-10-18",
-  "tracking_days": 53,
+  "tracking_days": 54,
   "betting_days": 9,
   "bets_settled": 23,
   "bets_open_published": 0,
