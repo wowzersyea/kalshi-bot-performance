@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2026-12-18T00:00:04.469575+00:00",
+ "generated_at": "2026-12-18T01:20:04.070071+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -30,7 +30,7 @@
   "tracking_days": 62,
   "betting_days": 10,
   "bets_settled": 31,
-  "bets_open_published": 0,
+  "bets_open_published": 1,
   "wins": 15,
   "win_rate_pct": 48.39,
   "staked_usd": 47.89,
@@ -40,8 +40,8 @@
   "return_on_capital_pct": -1.67,
   "max_drawdown_pct": -13.25,
   "profit_factor": 0.967,
-  "avg_entry_price": 0.4048,
-  "avg_clv_cents": 0.07,
+  "avg_entry_price": 0.4069,
+  "avg_clv_cents": -0.03,
   "pnl_sources": {
    "kalshi_settlement": 31,
    "bot_ledger": 0
@@ -1161,6 +1161,32 @@
    "pnl": -1.6125,
    "settled_at": "2026-12-14T00:35:30.433457Z",
    "pnl_source": "kalshi_settlement"
+  },
+  {
+   "id": "b94e921f-bab9-4ecd-a760-484851990d37",
+   "kalshi_order_id": "01a2864e-3ca0-7422-a89d-bc17d03c9960",
+   "placed_at": "2026-12-17T23:20:04.051026+00:00",
+   "game_id": "2026_15_SF_LAC",
+   "kickoff": "2026-12-18T01:15:00+00:00",
+   "game_day": "2026-12-17",
+   "nfl_week": "2026-wk15",
+   "market": "SPREAD",
+   "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF11",
+   "side": "YES",
+   "selection": "SF by 11.0+",
+   "contracts": 4.0,
+   "entry_price": 0.47,
+   "fees": 0.0696,
+   "cost": 1.9496,
+   "model_prob": 0.595,
+   "edge_pp_at_entry": 10.76,
+   "closing_price": 0.44,
+   "clv_cents": -3.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_at": null,
+   "pnl_source": null
   }
  ],
  "verification": {
