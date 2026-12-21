@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2026-12-21T00:00:04.323959+00:00",
+ "generated_at": "2026-12-21T08:20:04.056523+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -43,8 +43,8 @@
   "avg_entry_price": 0.4025,
   "avg_clv_cents": -0.09,
   "pnl_sources": {
-   "kalshi_settlement": 36,
-   "bot_ledger": 0
+   "kalshi_settlement": 35,
+   "bot_ledger": 1
   }
  },
  "daily": [
@@ -435,8 +435,8 @@
    "status": "settled",
    "result": "won",
    "pnl": 0.4227,
-   "settled_at": "2026-10-18T20:47:22.168618Z",
-   "pnl_source": "kalshi_settlement"
+   "settled_at": null,
+   "pnl_source": "bot_ledger"
   },
   {
    "id": "f703cd6c-f11a-4101-8119-797efc5fa187",
