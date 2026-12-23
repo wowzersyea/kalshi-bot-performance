@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2026-12-23T09:00:03.968926+00:00",
+ "generated_at": "2026-12-23T09:10:03.987358+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -43,8 +43,8 @@
   "avg_entry_price": 0.4025,
   "avg_clv_cents": -0.09,
   "pnl_sources": {
-   "kalshi_settlement": 32,
-   "bot_ledger": 4
+   "kalshi_settlement": 31,
+   "bot_ledger": 5
   }
  },
  "daily": [
@@ -79,7 +79,7 @@
    "staked": 1.77,
    "pnl": 2.23,
    "fees": 0.07,
-   "roi_on_stake_pct": 126.39,
+   "roi_on_stake_pct": 126.4,
    "return_on_capital_pct": 4.19,
    "cum_pnl": 2.67,
    "drawdown_pct": 0.0
@@ -337,7 +337,7 @@
    "staked": 1.77,
    "pnl": 2.23,
    "fees": 0.07,
-   "roi_on_stake_pct": 126.39,
+   "roi_on_stake_pct": 126.4,
    "return_on_capital_pct": 4.19
   },
   {
@@ -504,17 +504,17 @@
    "selection": "MIA wins",
    "contracts": 2.0,
    "entry_price": 0.35,
-   "fees": 0.0319,
-   "cost": 0.7319,
+   "fees": 0.0318,
+   "cost": 0.7318,
    "model_prob": 0.446,
    "edge_pp_at_entry": 8.01,
    "closing_price": 0.36,
    "clv_cents": 1.0,
    "status": "settled",
    "result": "won",
-   "pnl": 1.2681,
-   "settled_at": "2026-10-25T20:01:52.550924Z",
-   "pnl_source": "kalshi_settlement"
+   "pnl": 1.2682,
+   "settled_at": null,
+   "pnl_source": "bot_ledger"
   },
   {
    "id": "e46e6593-3ecb-48f2-b310-96c3a0896a91",
