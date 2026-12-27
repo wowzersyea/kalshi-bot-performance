@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2026-12-27T18:00:04.290454+00:00",
+ "generated_at": "2026-12-27T21:20:04.176005+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -28,22 +28,22 @@
  "summary": {
   "tracking_start": "2026-10-18",
   "tracking_days": 71,
-  "betting_days": 14,
-  "bets_settled": 37,
-  "bets_open_published": 3,
-  "wins": 18,
-  "win_rate_pct": 48.65,
-  "staked_usd": 59.43,
-  "pnl_usd": 4.57,
-  "fees_usd": 2.44,
-  "roi_on_stake_pct": 7.7,
-  "return_on_capital_pct": 8.58,
+  "betting_days": 15,
+  "bets_settled": 40,
+  "bets_open_published": 0,
+  "wins": 20,
+  "win_rate_pct": 50.0,
+  "staked_usd": 64.81,
+  "pnl_usd": 6.19,
+  "fees_usd": 2.64,
+  "roi_on_stake_pct": 9.56,
+  "return_on_capital_pct": 11.61,
   "max_drawdown_pct": -16.48,
-  "profit_factor": 1.141,
+  "profit_factor": 1.181,
   "avg_entry_price": 0.402,
   "avg_clv_cents": -0.08,
   "pnl_sources": {
-   "kalshi_settlement": 27,
+   "kalshi_settlement": 30,
    "bot_ledger": 10
   }
  },
@@ -215,6 +215,18 @@
    "return_on_capital_pct": 11.06,
    "cum_pnl": 4.57,
    "drawdown_pct": -4.22
+  },
+  {
+   "period": "2026-12-27",
+   "bets": 3,
+   "wins": 2,
+   "staked": 5.38,
+   "pnl": 1.62,
+   "fees": 0.2,
+   "roi_on_stake_pct": 30.09,
+   "return_on_capital_pct": 3.04,
+   "cum_pnl": 6.19,
+   "drawdown_pct": -1.54
   }
  ],
  "weekly": [
@@ -300,13 +312,13 @@
   },
   {
    "period": "2026-W52",
-   "bets": 1,
-   "wins": 1,
-   "staked": 2.1,
-   "pnl": 5.89,
-   "fees": 0.1,
-   "roi_on_stake_pct": 280.05,
-   "return_on_capital_pct": 11.06
+   "bets": 4,
+   "wins": 3,
+   "staked": 7.49,
+   "pnl": 7.51,
+   "fees": 0.31,
+   "roi_on_stake_pct": 100.37,
+   "return_on_capital_pct": 14.09
   }
  ],
  "monthly": [
@@ -332,13 +344,13 @@
   },
   {
    "period": "2026-12",
-   "bets": 16,
-   "wins": 7,
-   "staked": 29.75,
-   "pnl": 2.25,
-   "fees": 1.22,
-   "roi_on_stake_pct": 7.55,
-   "return_on_capital_pct": 4.21
+   "bets": 19,
+   "wins": 9,
+   "staked": 35.13,
+   "pnl": 3.87,
+   "fees": 1.42,
+   "roi_on_stake_pct": 11.0,
+   "return_on_capital_pct": 7.25
   }
  ],
  "nfl_weeks": [
@@ -434,13 +446,13 @@
   },
   {
    "period": "2026-wk16",
-   "bets": 1,
-   "wins": 1,
-   "staked": 2.1,
-   "pnl": 5.89,
-   "fees": 0.1,
-   "roi_on_stake_pct": 280.05,
-   "return_on_capital_pct": 11.06
+   "bets": 4,
+   "wins": 3,
+   "staked": 7.49,
+   "pnl": 7.51,
+   "fees": 0.31,
+   "roi_on_stake_pct": 100.37,
+   "return_on_capital_pct": 14.09
   }
  ],
  "bets": [
@@ -1420,17 +1432,17 @@
    "selection": "MIA wins",
    "contracts": 5.0,
    "entry_price": 0.34,
-   "fees": 0.0785,
-   "cost": 1.7785,
+   "fees": 0.0786,
+   "cost": 1.7786,
    "model_prob": 0.473,
    "edge_pp_at_entry": 11.73,
    "closing_price": 0.34,
    "clv_cents": 0.0,
-   "status": "open",
-   "result": null,
-   "pnl": null,
-   "settled_at": null,
-   "pnl_source": null
+   "status": "settled",
+   "result": "lost",
+   "pnl": -1.7786,
+   "settled_at": "2026-12-27T21:11:37.259619Z",
+   "pnl_source": "kalshi_settlement"
   },
   {
    "id": "cf58e8e2-0fd1-4804-9717-8d6e9be9bcc5",
@@ -1452,11 +1464,11 @@
    "edge_pp_at_entry": 7.25,
    "closing_price": 0.52,
    "clv_cents": 0.0,
-   "status": "open",
-   "result": null,
-   "pnl": null,
-   "settled_at": null,
-   "pnl_source": null
+   "status": "settled",
+   "result": "won",
+   "pnl": 1.3875,
+   "settled_at": "2026-12-27T21:13:37.340754Z",
+   "pnl_source": "kalshi_settlement"
   },
   {
    "id": "8e22b112-0ea9-4b08-8287-c5607aa09884",
@@ -1472,17 +1484,17 @@
    "selection": "TB by 4.0+",
    "contracts": 4.0,
    "entry_price": 0.48,
-   "fees": 0.0696,
-   "cost": 1.9896,
+   "fees": 0.0699,
+   "cost": 1.9899,
    "model_prob": 0.576,
    "edge_pp_at_entry": 7.85,
    "closing_price": 0.48,
    "clv_cents": 0.0,
-   "status": "open",
-   "result": null,
-   "pnl": null,
-   "settled_at": null,
-   "pnl_source": null
+   "status": "settled",
+   "result": "won",
+   "pnl": 2.0101,
+   "settled_at": "2026-12-27T21:11:32.228404Z",
+   "pnl_source": "kalshi_settlement"
   }
  ],
  "verification": {
