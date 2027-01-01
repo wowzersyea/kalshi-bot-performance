@@ -1,6 +1,6 @@
 {
  "schema": "lazyedge-bot.performance/v1",
- "generated_at": "2027-01-01T00:00:04.544845+00:00",
+ "generated_at": "2027-01-01T01:20:04.091606+00:00",
  "strategy": {
   "name": "LazyEdge PRICE_GAP -> Kalshi (NFL)",
   "venue": "Kalshi",
@@ -30,7 +30,7 @@
   "tracking_days": 76,
   "betting_days": 15,
   "bets_settled": 40,
-  "bets_open_published": 0,
+  "bets_open_published": 1,
   "wins": 20,
   "win_rate_pct": 50.0,
   "staked_usd": 64.81,
@@ -40,7 +40,7 @@
   "return_on_capital_pct": 11.61,
   "max_drawdown_pct": -16.48,
   "profit_factor": 1.181,
-  "avg_entry_price": 0.402,
+  "avg_entry_price": 0.3963,
   "avg_clv_cents": -0.08,
   "pnl_sources": {
    "kalshi_settlement": 26,
@@ -1495,6 +1495,32 @@
    "pnl": 2.0101,
    "settled_at": "2026-12-27T21:11:32.228404Z",
    "pnl_source": "kalshi_settlement"
+  },
+  {
+   "id": "264df79e-ce7e-453f-8b74-76444256674c",
+   "kalshi_order_id": "01a2ce67-44a0-7933-b5f7-9b8c82b359f3",
+   "placed_at": "2026-12-31T23:20:04.002109+00:00",
+   "game_id": "2026_17_BAL_CIN",
+   "kickoff": "2027-01-01T01:15:00+00:00",
+   "game_day": "2026-12-31",
+   "nfl_week": "2026-wk17",
+   "market": "ML",
+   "ticker": "KXNFLGAME-26DEC31BALCIN-BAL",
+   "side": "YES",
+   "selection": "BAL wins",
+   "contracts": 11.0,
+   "entry_price": 0.17,
+   "fees": 0.1078,
+   "cost": 1.9778,
+   "model_prob": 0.284,
+   "edge_pp_at_entry": 10.41,
+   "closing_price": 0.17,
+   "clv_cents": 0.0,
+   "status": "open",
+   "result": null,
+   "pnl": null,
+   "settled_at": null,
+   "pnl_source": null
   }
  ],
  "verification": {
